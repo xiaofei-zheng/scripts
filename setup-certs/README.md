@@ -9,7 +9,7 @@ One-command setup for trusting AMD internal services (e.g., SaFE platform, MCP s
 No need to clone — just run:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/xfzheng-amd/scripts/main/setup-certs/setup.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/xiaofei-zheng/scripts/main/setup-certs/setup.sh | sudo bash
 ```
 
 The script downloads the certificates from GitHub automatically.
@@ -21,7 +21,7 @@ Reconnect your Cursor Remote SSH session after running the script.
 Open PowerShell as Administrator and run:
 
 ```powershell
-irm https://raw.githubusercontent.com/xfzheng-amd/scripts/main/setup-certs/setup.bat -OutFile $env:TEMP\setup.bat; cmd /c $env:TEMP\setup.bat
+irm https://raw.githubusercontent.com/xiaofei-zheng/scripts/main/setup-certs/setup.bat -OutFile $env:TEMP\setup.bat; cmd /c $env:TEMP\setup.bat
 ```
 
 Restart Cursor after running the script.

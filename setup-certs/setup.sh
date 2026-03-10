@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_RAW="https://raw.githubusercontent.com/xfzheng-amd/scripts/main/setup-certs"
+REPO_RAW="https://raw.githubusercontent.com/xiaofei-zheng/scripts/main/setup-certs"
 
 echo "[1/4] Downloading CA certificates from GitHub..."
 curl -fsSL "$REPO_RAW/amd-root-ca.crt"    -o /usr/local/share/ca-certificates/amd-root-ca.crt

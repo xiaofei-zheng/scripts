@@ -1,7 +1,7 @@
 @echo off
 setlocal
 
-set "REPO_RAW=https://raw.githubusercontent.com/xfzheng-amd/scripts/main/setup-certs"
+set "REPO_RAW=https://raw.githubusercontent.com/xiaofei-zheng/scripts/main/setup-certs"
 set "CERT_DIR=%USERPROFILE%\.amd-certs"
 
 echo [1/4] Downloading CA certificates from GitHub...

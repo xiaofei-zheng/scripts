@@ -9,7 +9,7 @@ One-command setup for trusting AMD internal services (e.g., SaFE platform, MCP s
 No need to clone — just run:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/xiaofei-zheng/scripts/main/setup-certs/setup.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/xiaofei-zheng/scripts/main/setup-certs/setup.sh | bash
 ```
 
 The script downloads the certificates from GitHub automatically.
